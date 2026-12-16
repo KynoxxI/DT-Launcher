@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DT-Launcher — Dofus Touch sur PC, en multi-compte</title>
+  <meta name="description" content="Jouez à Dofus Touch sur PC avec jusqu’à 5 comptes dans une seule fenêtre. Gratuit, sans publicité, rien à installer. Projet non officiel." />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="icon" href="img/icon.ico" />
+  <link rel="preload" href="fonts/kanit-latin-900-italic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#accueil" aria-label="DT-Launcher, accueil">
+        <span class="emblem" style="--s: 34px" aria-hidden="true"><img class="wings" src="img/emblem-112-wings.svg" alt="" /><img class="egg" src="img/emblem-112-egg.svg" alt="" /><img class="arrow" src="img/emblem-112-arrow.svg" alt="" /></span>
+        <span class="logo"><i>DT-</i>LAUNCHER</span>
+      </a>
+      <span class="version" data-version>v0.3.1</span>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <nav id="menu" aria-label="Navigation principale">
+        <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="#telecharger">Télécharger</a>
+        <a href="#installation">Installation</a>
+        <a href="#configuration">Configuration</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn-discord" href="https://discord.gg/AGdwQfFqyH" target="_blank" rel="noopener">Discord</a>
+      <a class="btn-dl" data-download href="https://github.com/KynoxxI/DT-Launcher/releases/latest/download/DT-Launcher.exe">Télécharger</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero wrap" id="accueil">
+      <div class="pitch">
+        <p class="pill"><span class="dot"></span>Nouveau&nbsp; • &nbsp;DT-Launcher <span data-version>v0.3.1</span> disponible</p>
+        <h1>Jouez à Dofus Touch <em>sur PC Windows</em> en multi-compte.</h1>
+        <p class="lead">Jusqu’à 5 comptes séparés dans une seule fenêtre. Basculez d’un personnage à l’autre en un raccourci, et laissez vos mules suivre votre leader grâce à l’Auto-Suivi.</p>
+        <div class="cta">
+          <a class="cta-main" data-download href="https://github.com/KynoxxI/DT-Launcher/releases/latest/download/DT-Launcher.exe">
+            <img src="img/icon-download.svg" width="16" height="18" alt="" />
+            <span><b>Télécharger pour Windows</b><small>Windows 10 / 11 (64-bit) • .exe • <span data-size>113 Mo</span></small></span>
+          </a>
+          <a class="cta-alt" href="https://discord.gg/AGdwQfFqyH" target="_blank" rel="noopener"><b>Rejoindre le Discord</b><small>Entraide • Nouvelles versions</small></a>
+        </div>
+        <ul class="stats">
+          <li><b>5 comptes</b>Dans une seule fenêtre</li>
+          <li><b class="green">1 fichier</b>Rien à installer</li>
+          <li><b>100 %</b>Gratuit &amp; sans pub</li>
+        </ul>
+      </div>
+
+      <!-- Aperçu stylisé de l'application (décoratif) -->
+      <div class="preview" aria-hidden="true">
+        <div class="app">
+          <div class="app-bar">
+            <span class="emblem" style="--s: 18px"><img class="wings" src="img/emblem-112-wings.svg" alt="" /><img class="egg" src="img/emblem-112-egg.svg" alt="" /><img class="arrow" src="img/emblem-112-arrow.svg" alt="" /></span>
+            DT-LAUNCHER&nbsp; <span data-version>v0.3.1</span><i></i><i></i><i></i>
+          </div>
+          <div class="app-rail">
+            <span class="home"><span class="emblem" style="--s: 20px"><img class="wings" src="img/emblem-112-wings.svg" alt="" /><img class="egg" src="img/emblem-112-egg.svg" alt="" /><img class="arrow" src="img/emblem-112-arrow.svg" alt="" /></span></span>
+            <span class="on">CRA</span><span class="red">IOP</span><span class="aqua">ENI</span><span class="gold">PAN</span>
+          </div>
+          <div class="app-tabs"><b>Mon-Cra</b><span>Mon-Iop</span><span>Mon-Eni</span><em>Auto-suivi on</em><em class="aqua">Combat</em></div>
+          <div class="app-body">
+            <div class="app-hero">
+              <span class="tag">● &nbsp;Client à jour</span>
+              <span class="logo"><i>DT-</i>LAUNCHER</span>
+              <p>Session multi-compte 4 personnages prête au lancement.</p>
+              <span class="b1">Lancer le jeu</span><span class="b2">Multi-compte (4)</span>
+            </div>
+            <div class="app-card"><b>Raccourcis</b><p>Compte suivant<kbd>Ctrl+Tab</kbd></p><p>Équipe prête<kbd>Ctrl+P</kbd></p><p>Passer le tour<kbd>Ctrl+T</kbd></p></div>
+            <div class="app-card"><b>Session</b><strong>4 / 5 comptes ouverts</strong><small>1 leader • 3 suiveurs</small><span class="bar"><i></i></span></div>
+          </div>
+        </div>
+        <div class="float f1"><span><img src="img/icon-check.svg" width="16" height="13" alt="" /></span><p><b>4 comptes synchronisés</b><small>Chacun avec sa propre session</small></p></div>
+        <div class="float f2"><i></i><p><b>Auto-suivi du leader actif</b><small>Bascule rapide Ctrl+1 à Ctrl+5</small></p></div>
+      </div>
+    </section>
+
+    <section class="wrap os" id="telecharger">
+      <div class="head">
+        <div><p class="kicker">Téléchargement direct</p><h2>Choisissez votre système d’exploitation</h2></div>
+        <p class="stable"><span class="dot"></span>Version <span data-version>v0.3.1</span>&nbsp; • &nbsp;Empreinte SHA-256 publiée</p>
+      </div>
+      <div class="grid3">
+        <article class="card win">
+          <div class="card-top"><span class="ico green win-ico" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="chip green">Disponible</span></div>
+          <h3>Windows 10 / 11</h3>
+          <p class="l1">Un seul fichier .exe, sans installation • 64-bit</p>
+          <p class="l2"><span data-size>113 Mo</span> • Le jeu se télécharge au premier lancement</p>
+          <a class="get" data-download href="https://github.com/KynoxxI/DT-Launcher/releases/latest/download/DT-Launcher.exe">Télécharger (.exe)</a>
+        </article>
+        <article class="card off">
+          <div class="card-top"><span class="ico gold" aria-hidden="true"><img src="img/icon-macos.svg" width="22" height="26" alt="" /><img class="mac-dot" src="img/macos-dot.svg" width="6" height="6" alt="" /></span><span class="chip gold">Indisponible</span></div>
+          <h3>macOS</h3>
+          <p class="l1">Il n’existe pas de version Mac pour l’instant</p>
+          <p class="l2">Intéressé&nbsp;? Dites-le sur le Discord</p>
+          <span class="get gold">Pas encore disponible</span>
+        </article>
+        <article class="card off">
+          <div class="card-top"><span class="ico aqua" aria-hidden="true"><img src="img/icon-linux.svg" width="22" height="16" alt="" /></span><span class="chip aqua">Indisponible</span></div>
+          <h3>Linux</h3>
+          <p class="l1">Il n’existe pas de version Linux pour l’instant</p>
+          <p class="l2">Intéressé&nbsp;? Dites-le sur le Discord</p>
+          <span class="get aqua">Pas encore disponible</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" id="fonctionnalites">
+      <p class="kicker">Fonctionnalités clés</p>
+      <h2>Taillé pour le multi-compte</h2>
+      <div class="grid3 features">
+        <article class="card">
+          <div class="card-top"><span class="ico green tabs-ico" aria-hidden="true"><i></i><i></i></span><span class="chip green">5 comptes</span></div>
+          <h3>Multi-Compte par Onglets</h3>
+          <p>Jouez jusqu’à 5 personnages dans la même fenêtre. Chaque compte garde sa propre session, enregistrée sur votre PC.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="ico aqua" aria-hidden="true"><img src="img/icon-follow.svg" width="20" height="18" alt="" /></span><span class="chip aqua">Ctrl + F</span></div>
+          <h3>Auto-Suivi du Leader</h3>
+          <p>Choisissez un leader&nbsp;: vos autres comptes présents sur la même carte le suivent quand il change de carte, hors combat.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="ico gold" aria-hidden="true"><img src="img/icon-bolt.svg" width="16" height="20" alt="" /></span><span class="chip gold">Combat</span></div>
+          <h3>L’Onglet Suit le Tour</h3>
+          <p>En combat, le compte qui doit jouer s’affiche tout seul, à condition d’être dans le même combat que le compte affiché.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="ico green keys-ico" aria-hidden="true"><i></i></span><span class="chip green">Ctrl + Tab</span></div>
+          <h3>Raccourcis Clavier Rapides</h3>
+          <p>Passez d’un personnage à l’autre avec Ctrl+Tab ou Ctrl+1 à Ctrl+5. Toutes ces touches se changent dans les réglages.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="ico aqua target-ico" aria-hidden="true"><img src="img/target-1.svg" alt="" /><img src="img/target-2.svg" alt="" /><img src="img/target-3.svg" alt="" /></span><span class="chip aqua">Ctrl + P</span></div>
+          <h3>Équipe Prête &amp; Alertes</h3>
+          <p>Mettez toute l’équipe prête d’une touche, passez un tour avec Ctrl+T, et recevez des notifications Windows&nbsp;: message privé, groupe, combat.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="ico gold" aria-hidden="true"><img src="img/icon-update.svg" width="22" height="20" alt="" /></span><span class="chip gold">Auto-màj</span></div>
+          <h3>Jeu Toujours à Jour</h3>
+          <p>Au démarrage, le launcher récupère la dernière version de Dofus Touch auprès d’Ankama, sans rien réinstaller.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" id="installation">
+      <div class="guide">
+        <p class="kicker">Guide d’installation rapide</p>
+        <h2>Prêt à jouer en trois étapes</h2>
+        <ol>
+          <li><span class="num n1">01</span><h3>Téléchargez le launcher</h3><p>Double-cliquez sur DT-Launcher.exe. Si Windows affiche un avertissement&nbsp;:&nbsp;«&nbsp;Informations complémentaires&nbsp;», puis&nbsp;«&nbsp;Exécuter quand même&nbsp;».</p></li>
+          <li><span class="num n2">02</span><h3>Ajoutez vos comptes</h3><p>Cliquez sur&nbsp;«&nbsp;+&nbsp;» pour chaque compte, puis connectez-vous sur la page officielle d’Ankama.</p></li>
+          <li><span class="num n3">03</span><h3>Lancez &amp; jouez</h3><p>Clic droit sur un compte pour choisir le leader et les suiveurs, puis activez l’Auto-Suivi avec Ctrl+F.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap duo">
+      <div id="configuration">
+        <p class="kicker">Compatibilité</p>
+        <h2>Configuration conseillée</h2>
+        <div class="table"><table>
+          <thead><tr><th scope="col">Composant</th><th scope="col">1–2 comptes</th><th scope="col">4–5 comptes</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Système</th><td>Windows 10 64-bit</td><td>Windows 11 64-bit</td></tr>
+            <tr><th scope="row">Processeur</th><td>Double cœur</td><td>Quadruple cœur</td></tr>
+            <tr><th scope="row">Mémoire</th><td>4 Go</td><td>8 Go ou plus</td></tr>
+            <tr><th scope="row">Stockage</th><td>1 Go libre</td><td>2 Go libres, sur SSD</td></tr>
+            <tr><th scope="row">Connexion</th><td>Internet requis</td><td>Internet requis</td></tr>
+          </tbody>
+        </table></div>
+        <div class="sha">
+          <span class="ico green" aria-hidden="true"><img src="img/icon-shield.svg" width="22" height="24" alt="" /></span>
+          <div>
+            <h3>Téléchargement vérifiable SHA-256</h3>
+            <p>L’exe n’est pas signé&nbsp;: comparez son empreinte avant de l’ouvrir.</p>
+            <button type="button" data-copy title="Copier l’empreinte complète"><span>SHA-256&nbsp;:</span> <code data-sha>219def628f4f4c236e594e766c79e72a0a68da246ca3687bcbe03cb84a5acdb6</code><em>Copier</em></button>
+          </div>
+        </div>
+      </div>
+
+      <div id="faq">
+        <p class="kicker gold">Questions fréquentes</p>
+        <h2>Tout savoir avant d’installer</h2>
+        <details name="faq" open><summary>DT-Launcher est-il 100 % gratuit et sans publicité&nbsp;?</summary><p>Oui. Aucune publicité, aucun abonnement, et toutes les fonctionnalités sont disponibles dès le premier lancement.</p></details>
+        <details name="faq"><summary>Est-ce un outil officiel&nbsp;? Est-ce que je risque quelque chose&nbsp;?</summary><p>Non, ce projet n’est ni affilié à Ankama, ni approuvé par Ankama. Utiliser un client modifié, ou agir sur plusieurs comptes avec une seule touche, peut être contraire aux conditions du jeu et entraîner une sanction. Vous l’utilisez à vos risques.</p></details>
+        <details name="faq"><summary>Combien de comptes puis-je lancer en même temps&nbsp;?</summary><p>Jusqu’à 5. Chaque compte ouvert utilise de la mémoire&nbsp;: sur un PC modeste, commencez par un ou deux.</p></details>
+        <details name="faq"><summary>Mes identifiants sont-ils en sécurité&nbsp;?</summary><p>Vous vous connectez sur la page officielle d’Ankama. Vos sessions restent dans un dossier de votre PC et ne nous sont jamais envoyées. Ne partagez jamais ce dossier&nbsp;: il permet d’accéder à vos comptes.</p></details>
+        <details name="faq"><summary>Dois-je installer Java ou un émulateur Android&nbsp;?</summary><p>Non. Un seul fichier suffit. Au premier lancement, le jeu est téléchargé automatiquement depuis les serveurs d’Ankama.</p></details>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="final">
+        <div class="final-top"><span class="emblem" style="--s: 52px" aria-hidden="true"><img class="wings" src="img/emblem-112-wings.svg" alt="" /><img class="egg" src="img/emblem-112-egg.svg" alt="" /><img class="arrow" src="img/emblem-112-arrow.svg" alt="" /></span><span class="pill">● &nbsp;Projet communautaire gratuit</span></div>
+        <h2>Prêt à réunir votre équipe&nbsp;?</h2>
+        <p>Téléchargez DT-Launcher <span data-version>v0.3.1</span> gratuitement et rejoignez le serveur Discord pour les mises à jour et l’entraide.</p>
+        <div class="cta">
+          <a class="big green" data-download href="https://github.com/KynoxxI/DT-Launcher/releases/latest/download/DT-Launcher.exe">Télécharger <span data-version>v0.3.1</span> (gratuit)</a>
+          <a class="big gold" href="https://discord.gg/AGdwQfFqyH" target="_blank" rel="noopener">Rejoindre le Discord</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div class="about">
+          <span class="brand"><span class="emblem" style="--s: 36px" aria-hidden="true"><img class="wings" src="img/emblem-112-wings.svg" alt="" /><img class="egg" src="img/emblem-112-egg.svg" alt="" /><img class="arrow" src="img/emblem-112-arrow.svg" alt="" /></span><span class="logo"><i>DT-</i>LAUNCHER</span></span>
+          <p>Le launcher pour jouer à Dofus Touch sur PC, avec plusieurs comptes dans la même fenêtre.</p>
+          <small>Projet communautaire indépendant — Non affilié à Ankama. Dofus Touch est une marque d’Ankama.</small>
+        </div>
+        <nav aria-label="Produit"><h3>Produit</h3>
+          <a data-download href="https://github.com/KynoxxI/DT-Launcher/releases/latest/download/DT-Launcher.exe">Télécharger (Windows)</a>
+          <a href="#fonctionnalites">Fonctionnalités</a>
+          <a href="https://github.com/KynoxxI/DT-Launcher/releases" target="_blank" rel="noopener">Notes de mise à jour</a></nav>
+        <nav aria-label="Support"><h3>Support</h3>
+          <a href="#installation">Guide d’installation</a><a href="#configuration">Configuration conseillée</a><a href="#faq">Questions fréquentes</a></nav>
+        <nav aria-label="Communauté"><h3>Communauté</h3>
+          <a href="https://discord.gg/AGdwQfFqyH" target="_blank" rel="noopener">Serveur Discord</a>
+          <a href="https://github.com/KynoxxI/DT-Launcher" target="_blank" rel="noopener">Page GitHub</a></nav>
+      </div>
+      <div class="legal"><span>© 2026 DT-Launcher&nbsp; • &nbsp;Version <span data-version>v0.3.1</span></span><b>Windows 10 / 11</b></div>
+    </div>
+  </footer>
+
+  <dialog id="modal" aria-labelledby="modal-title">
+    <form method="dialog"><button class="close" aria-label="Fermer">×</button></form>
+    <div class="check" aria-hidden="true"><img src="img/modal-ring-1.svg" alt="" /><img src="img/modal-ring-2.svg" alt="" /><img class="tick" src="img/modal-check.svg" alt="" /></div>
+    <h2 id="modal-title">Téléchargement démarré&nbsp;!</h2>
+    <p class="sub">DT-Launcher <span data-version>v0.3.1</span> pour Windows (64-bit). Suivez l’avancement dans votre navigateur.</p>
+    <div class="file">
+      <span class="emblem" style="--s: 42px" aria-hidden="true"><img class="wings" src="img/emblem-112-wings.svg" alt="" /><img class="egg" src="img/emblem-112-egg.svg" alt="" /><img class="arrow" src="img/emblem-112-arrow.svg" alt="" /></span>
+      <div><b>DT-Launcher.exe</b><small><span data-size>113 Mo</span> • Exe non signé</small><span class="bar" aria-hidden="true"><i></i></span></div>
+      <a href="https://github.com/KynoxxI/DT-Launcher/releases/latest/download/DT-Launcher.exe">Lien direct</a>
+    </div>
+    <h3>Étapes suivantes</h3>
+    <ol>
+      <li><b>1. Ouvrez le .exe</b>Double-cliquez dessus, sur un PC Windows.</li>
+      <li><b>2. Autorisez-le</b>Informations complémentaires → Exécuter quand même.</li>
+      <li><b>3. Lancez l’équipe</b>Connectez vos comptes et jouez.</li>
+    </ol>
+    <div class="end"><button type="button" data-copy title="Copier l’empreinte complète"><span>SHA-256&nbsp;:</span> <code data-sha>219def628f4f4c236e594e766c79e72a0a68da246ca3687bcbe03cb84a5acdb6</code><em>Copier</em></button><a href="https://discord.gg/AGdwQfFqyH" target="_blank" rel="noopener">Aide sur Discord</a></div>
+  </dialog>
+</body>
+</html>
